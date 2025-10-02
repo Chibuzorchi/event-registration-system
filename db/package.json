@@ -1,0 +1,15 @@
+{
+  "name": "event-registration-db",
+  "version": "1.0.0",
+  "description": "Database initialization for Event Registration System",
+  "main": "init.js",
+  "scripts": {
+    "init": "node init.js"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.6"
+  },
+  "keywords": ["database", "sqlite", "event-registration"],
+  "author": "",
+  "license": "MIT"
+}
